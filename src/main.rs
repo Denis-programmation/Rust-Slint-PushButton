@@ -23,7 +23,6 @@ slint::slint!
         border-radius: 15px;
         background: black;
 
-        // Le curseur monte quand le switch est activé.
         Rectangle 
         {
             width: 26px;
